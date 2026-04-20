@@ -1,0 +1,7 @@
+id = "purple-night"
+name = "Purple Night"
+version = "0.1.0"
+schema_version = 1
+authors = ["Alex Alonso <alex28042@gmail.com>"]
+description = "Dark purple theme with a Night Owl syntax palette."
+repository = "https://github.com/alex28042/zed-purple-night"
